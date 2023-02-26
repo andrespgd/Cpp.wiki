@@ -1,2 +1,2 @@
 look at these funny monkeys:
-https://depositphotos.com/49361739/stock-photo-funny-monkey.html
+https://upload.wikimedia.org/wikipedia/commons/2/2f/Funny_monkey.jpg
